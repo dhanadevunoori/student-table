@@ -209,3 +209,18 @@ This project is open source and available under the [MIT License](LICENSE).
 <p align="center">
   Made with ❤️ by <a href="https://github.com/dhanadevunoori">dhanadevunoori</a>
 </p>
+---
+
+## 👩‍💻 My Contributions
+
+This project was built collaboratively. Here's what I ([@dhanadevunoori](https://github.com/dhanadevunoori)) specifically designed and implemented:
+
+- **UI Architecture** — Designed the full component structure: `StudentTable`, `StudentModal`, and `StudentDeleteModal` components with TypeScript interfaces
+- **CRUD Operations** — Built the `useStudents` custom hook handling add, edit, and delete logic with `localStorage` persistence
+- **Excel Export** — Implemented one-click `.xlsx` download using SheetJS with correct column mapping
+- **Form Validation** — Client-side validation for name, email format, and age fields inside the modal
+- **Glassmorphism Design** — Crafted the dark-theme UI with CSS variables, `backdrop-filter`, gradient title, and smooth modal animations
+- **Toast Notifications** — Integrated `react-hot-toast` for real-time success/error feedback on every action
+- **Responsive Layout** — Made the table and modals fully responsive across desktop, tablet, and mobile
+
+> Collaborated with [@Vinaynetha632](https://github.com/Vinaynetha632) on initial project setup and deployment to Vercel.
